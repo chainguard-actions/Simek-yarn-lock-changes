@@ -13,6 +13,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v0.13.0 | [`v0.13.0`](https://github.com/chainguard-actions/Simek-yarn-lock-changes/tree/v0.13.0) | [`9e29a4f`](https://github.com/Simek/yarn-lock-changes/commit/9e29a4fa4024304939245068f2a2327cb83847a6) | [`HARDENING.md`](https://github.com/chainguard-actions/Simek-yarn-lock-changes/blob/v0.13.0/HARDENING.md) |
 | v0.14.0 | [`v0.14.0`](https://github.com/chainguard-actions/Simek-yarn-lock-changes/tree/v0.14.0) | [`c754314`](https://github.com/Simek/yarn-lock-changes/commit/c7543145aaafdd8fc925cea5d85b2bd5a73091f8) | [`HARDENING.md`](https://github.com/chainguard-actions/Simek-yarn-lock-changes/blob/v0.14.0/HARDENING.md) |
 | v0.14.1 | [`v0.14.1`](https://github.com/chainguard-actions/Simek-yarn-lock-changes/tree/v0.14.1) | [`59f47ee`](https://github.com/Simek/yarn-lock-changes/commit/59f47ee499424d2c2437c5aebf863b5c6d50a5bc) | [`HARDENING.md`](https://github.com/chainguard-actions/Simek-yarn-lock-changes/blob/v0.14.1/HARDENING.md) |
+| v0.15.0 | [`v0.15.0`](https://github.com/chainguard-actions/Simek-yarn-lock-changes/tree/v0.15.0) | [`45e7c5a`](https://github.com/Simek/yarn-lock-changes/commit/45e7c5a98943db4a658c9ff16cda843677bf9983) | [`HARDENING.md`](https://github.com/chainguard-actions/Simek-yarn-lock-changes/blob/v0.15.0/HARDENING.md) |
 
 ## Privacy
 

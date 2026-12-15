@@ -1,0 +1,39 @@
+{
+  "name": "yarn-lock-changes",
+  "version": "0.15.0",
+  "main": "dist/index.js",
+  "repository": "github:Simek/yarn-lock-changes",
+  "author": "Simek <me@simek.dev>",
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild src/action.ts --bundle --platform=node --target=node22 --minify --legal-comments=none --outfile=dist/index.js",
+    "lint": "oxlint --type-aware && oxfmt --check",
+    "lint:fix": "oxlint --type-aware --fix && oxfmt",
+    "optimize": "svgo -f ./assets",
+    "test": "node --import tsx --test"
+  },
+  "dependencies": {
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "markdown-table": "^3.1.0",
+    "semver": "^7.8.6"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "@types/semver": "^7.8.0",
+    "@yarnpkg/lockfile": "^1.1.0",
+    "@yarnpkg/parsers": "^3.1.0",
+    "esbuild": "^0.28.2",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-plugin-golden": "^0.1.2",
+    "oxlint-tsgolint": "^7.0.2009",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "volta": {
+    "node": "24.19.0",
+    "yarn": "1.22.22"
+  },
+  "packageManager": "yarn@1.22.22"
+}
